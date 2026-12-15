@@ -44,7 +44,7 @@ overrides:
   cross-spawn@>=7.0.0 <7.1.0: ^7.1.2
   # GHSA-37g9-w4hg-h9qr (high): ws. miniflare (wrangler, packages/website deploy tooling) pins
   # ws to exactly 8.21.0, so a lockfile refresh cannot lift that copy. 8.23.0 is the patch.
-  ws@>=8.0.0 <8.23.0: ^8.23.0
+  ws@>=8.0.0 <8.23.0: ^8.23.1
   # @opencode-ai/plugin is a type-only devDependency of packages/kit. It declares
   # effect@4.0.0-beta.83, which trustPolicy rejects, and the published root .d.ts
   # never imports effect. Drop that one edge instead of installing either pin.
