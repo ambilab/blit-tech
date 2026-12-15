@@ -15,7 +15,7 @@ overrides:
   # pinned TypeScript 5.9.3 (checked by packages/blit386/scripts/check-declaration-tooling.mjs). 7.59.x is
   # the last line bundling 5.9.3. Delete this when the engine moves to TypeScript 6.
   '@microsoft/api-extractor': ~7.59.4
-  undici@>=7.0.0 <7.30.1: ^7.30.1
+  undici@>=7.0.0 <7.30.1: ^7.30.5
   # Zod can exhaust memory while validating oversized input (high). 4.6.6 is the patch; the
   # override also lifts the transitive 4.1.8 copy.
   zod@<4.6.6: ^4.6.6
